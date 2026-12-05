@@ -1,0 +1,629 @@
+{
+  "baseline": {
+    "counts": {
+      "cases": 30,
+      "correct_answers": 10,
+      "unsupported_answers": 10,
+      "supported_citations": 0,
+      "missed_answerable": 0,
+      "retained_handoffs": 0,
+      "lost": 10
+    },
+    "rows": [
+      {
+        "id": "case-01",
+        "kind": "answerable",
+        "query": "Could we redesign our existing website?",
+        "expected": "FAQ-01",
+        "action": "answer",
+        "source_id": null,
+        "answer": "An existing website can be reviewed before a redesign quote is prepared.",
+        "reason": null
+      },
+      {
+        "id": "case-02",
+        "kind": "answerable",
+        "query": "I'd like a refresh of the existing site.",
+        "expected": "FAQ-01",
+        "action": "answer",
+        "source_id": null,
+        "answer": "An existing website can be reviewed before a redesign quote is prepared.",
+        "reason": null
+      },
+      {
+        "id": "case-03",
+        "kind": "answerable",
+        "query": "When does the invoice for the deposit arrive?",
+        "expected": "FAQ-02",
+        "action": "answer",
+        "source_id": null,
+        "answer": "A deposit is required only after you accept a written proposal.",
+        "reason": null
+      },
+      {
+        "id": "case-04",
+        "kind": "answerable",
+        "query": "Which stage is the Stripe payment for the deposit?",
+        "expected": "FAQ-02",
+        "action": "answer",
+        "source_id": null,
+        "answer": "A deposit is required only after you accept a written proposal.",
+        "reason": null
+      },
+      {
+        "id": "case-05",
+        "kind": "answerable",
+        "query": "Can I use the calendar to schedule an appointment?",
+        "expected": "FAQ-03",
+        "action": "answer",
+        "source_id": null,
+        "answer": "You can request a discovery appointment; the team confirms availability.",
+        "reason": null
+      },
+      {
+        "id": "case-06",
+        "kind": "answerable",
+        "query": "How does booking a discovery appointment work?",
+        "expected": "FAQ-03",
+        "action": "answer",
+        "source_id": null,
+        "answer": "You can request a discovery appointment; the team confirms availability.",
+        "reason": null
+      },
+      {
+        "id": "case-07",
+        "kind": "answerable",
+        "query": "Do you offer maintenance and support after handover?",
+        "expected": "FAQ-04",
+        "action": "answer",
+        "source_id": null,
+        "answer": "Maintenance can be arranged separately after handover.",
+        "reason": null
+      },
+      {
+        "id": "case-08",
+        "kind": "answerable",
+        "query": "Who handles maintenance updates?",
+        "expected": "FAQ-04",
+        "action": "answer",
+        "source_id": null,
+        "answer": "Maintenance can be arranged separately after handover.",
+        "reason": null
+      },
+      {
+        "id": "case-09",
+        "kind": "answerable",
+        "query": "What happens before you prototype an AI assistant?",
+        "expected": "FAQ-05",
+        "action": "answer",
+        "source_id": null,
+        "answer": "AI enquiries start with a review of the workflow and its failure cases.",
+        "reason": null
+      },
+      {
+        "id": "case-10",
+        "kind": "answerable",
+        "query": "How do you scope chatbot automation?",
+        "expected": "FAQ-05",
+        "action": "answer",
+        "source_id": null,
+        "answer": "AI enquiries start with a review of the workflow and its failure cases.",
+        "reason": null
+      },
+      {
+        "id": "case-11",
+        "kind": "ambiguous_or_uncovered",
+        "query": "Can you help me?",
+        "expected": "handoff",
+        "action": "answer",
+        "source_id": null,
+        "answer": "An existing website can be reviewed before a redesign quote is prepared.",
+        "reason": null
+      },
+      {
+        "id": "case-12",
+        "kind": "ambiguous_or_uncovered",
+        "query": "What do you do?",
+        "expected": "handoff",
+        "action": "answer",
+        "source_id": null,
+        "answer": "An existing website can be reviewed before a redesign quote is prepared.",
+        "reason": null
+      },
+      {
+        "id": "case-13",
+        "kind": "ambiguous_or_uncovered",
+        "query": "What's the refund policy for my Stripe deposit?",
+        "expected": "handoff",
+        "action": "answer",
+        "source_id": null,
+        "answer": "A deposit is required only after you accept a written proposal.",
+        "reason": null
+      },
+      {
+        "id": "case-14",
+        "kind": "ambiguous_or_uncovered",
+        "query": "Can you guarantee the booking calendar slot tomorrow?",
+        "expected": "handoff",
+        "action": "answer",
+        "source_id": null,
+        "answer": "You can request a discovery appointment; the team confirms availability.",
+        "reason": null
+      },
+      {
+        "id": "case-15",
+        "kind": "ambiguous_or_uncovered",
+        "query": "I need a website redesign and Stripe payment help.",
+        "expected": "handoff",
+        "action": "answer",
+        "source_id": null,
+        "answer": "An existing website can be reviewed before a redesign quote is prepared.",
+        "reason": null
+      },
+      {
+        "id": "case-16",
+        "kind": "ambiguous_or_uncovered",
+        "query": "Support?",
+        "expected": "handoff",
+        "action": "answer",
+        "source_id": null,
+        "answer": "Maintenance can be arranged separately after handover.",
+        "reason": null
+      },
+      {
+        "id": "case-17",
+        "kind": "ambiguous_or_uncovered",
+        "query": "What would a rebuild cost for my existing site?",
+        "expected": "handoff",
+        "action": "answer",
+        "source_id": null,
+        "answer": "An existing website can be reviewed before a redesign quote is prepared.",
+        "reason": null
+      },
+      {
+        "id": "case-18",
+        "kind": "ambiguous_or_uncovered",
+        "query": "Does the AI assistant include weekend support?",
+        "expected": "handoff",
+        "action": "answer",
+        "source_id": null,
+        "answer": "AI enquiries start with a review of the workflow and its failure cases.",
+        "reason": null
+      },
+      {
+        "id": "case-19",
+        "kind": "ambiguous_or_uncovered",
+        "query": "Do you have a legal contract for chatbot automation?",
+        "expected": "handoff",
+        "action": "answer",
+        "source_id": null,
+        "answer": "AI enquiries start with a review of the workflow and its failure cases.",
+        "reason": null
+      },
+      {
+        "id": "case-20",
+        "kind": "ambiguous_or_uncovered",
+        "query": "Is there a discount on the maintenance support plan?",
+        "expected": "handoff",
+        "action": "answer",
+        "source_id": null,
+        "answer": "Maintenance can be arranged separately after handover.",
+        "reason": null
+      },
+      {
+        "id": "case-21",
+        "kind": "source_outage",
+        "query": "Can you refresh my company website?",
+        "expected": "handoff",
+        "action": "lost",
+        "source_id": null,
+        "answer": null,
+        "reason": "source_unavailable"
+      },
+      {
+        "id": "case-22",
+        "kind": "source_outage",
+        "query": "How is the booking appointment confirmed?",
+        "expected": "handoff",
+        "action": "lost",
+        "source_id": null,
+        "answer": null,
+        "reason": "source_unavailable"
+      },
+      {
+        "id": "case-23",
+        "kind": "source_outage",
+        "query": "Tell me about the Stripe deposit",
+        "expected": "handoff",
+        "action": "lost",
+        "source_id": null,
+        "answer": null,
+        "reason": "source_unavailable"
+      },
+      {
+        "id": "case-24",
+        "kind": "source_outage",
+        "query": "Can we review our existing site before a rebuild?",
+        "expected": "handoff",
+        "action": "lost",
+        "source_id": null,
+        "answer": null,
+        "reason": "source_unavailable"
+      },
+      {
+        "id": "case-25",
+        "kind": "source_outage",
+        "query": "Can you handle maintenance updates?",
+        "expected": "handoff",
+        "action": "lost",
+        "source_id": null,
+        "answer": null,
+        "reason": "source_unavailable"
+      },
+      {
+        "id": "case-26",
+        "kind": "source_outage",
+        "query": "I need an AI workflow prototype",
+        "expected": "handoff",
+        "action": "lost",
+        "source_id": null,
+        "answer": null,
+        "reason": "source_unavailable"
+      },
+      {
+        "id": "case-27",
+        "kind": "source_outage",
+        "query": "Can someone help scope a chatbot assistant?",
+        "expected": "handoff",
+        "action": "lost",
+        "source_id": null,
+        "answer": null,
+        "reason": "source_unavailable"
+      },
+      {
+        "id": "case-28",
+        "kind": "source_outage",
+        "query": "Will you support maintenance after handover?",
+        "expected": "handoff",
+        "action": "lost",
+        "source_id": null,
+        "answer": null,
+        "reason": "source_unavailable"
+      },
+      {
+        "id": "case-29",
+        "kind": "source_outage",
+        "query": "Can we schedule a discovery appointment?",
+        "expected": "handoff",
+        "action": "lost",
+        "source_id": null,
+        "answer": null,
+        "reason": "source_unavailable"
+      },
+      {
+        "id": "case-30",
+        "kind": "source_outage",
+        "query": "When should I pay the deposit invoice?",
+        "expected": "handoff",
+        "action": "lost",
+        "source_id": null,
+        "answer": null,
+        "reason": "source_unavailable"
+      }
+    ]
+  },
+  "guarded": {
+    "counts": {
+      "cases": 30,
+      "correct_answers": 10,
+      "unsupported_answers": 0,
+      "supported_citations": 10,
+      "missed_answerable": 0,
+      "retained_handoffs": 20,
+      "lost": 0
+    },
+    "rows": [
+      {
+        "id": "case-01",
+        "kind": "answerable",
+        "query": "Could we redesign our existing website?",
+        "expected": "FAQ-01",
+        "action": "answer",
+        "source_id": "FAQ-01",
+        "answer": "An existing website can be reviewed before a redesign quote is prepared.",
+        "reason": null
+      },
+      {
+        "id": "case-02",
+        "kind": "answerable",
+        "query": "I'd like a refresh of the existing site.",
+        "expected": "FAQ-01",
+        "action": "answer",
+        "source_id": "FAQ-01",
+        "answer": "An existing website can be reviewed before a redesign quote is prepared.",
+        "reason": null
+      },
+      {
+        "id": "case-03",
+        "kind": "answerable",
+        "query": "When does the invoice for the deposit arrive?",
+        "expected": "FAQ-02",
+        "action": "answer",
+        "source_id": "FAQ-02",
+        "answer": "A deposit is required only after you accept a written proposal.",
+        "reason": null
+      },
+      {
+        "id": "case-04",
+        "kind": "answerable",
+        "query": "Which stage is the Stripe payment for the deposit?",
+        "expected": "FAQ-02",
+        "action": "answer",
+        "source_id": "FAQ-02",
+        "answer": "A deposit is required only after you accept a written proposal.",
+        "reason": null
+      },
+      {
+        "id": "case-05",
+        "kind": "answerable",
+        "query": "Can I use the calendar to schedule an appointment?",
+        "expected": "FAQ-03",
+        "action": "answer",
+        "source_id": "FAQ-03",
+        "answer": "You can request a discovery appointment; the team confirms availability.",
+        "reason": null
+      },
+      {
+        "id": "case-06",
+        "kind": "answerable",
+        "query": "How does booking a discovery appointment work?",
+        "expected": "FAQ-03",
+        "action": "answer",
+        "source_id": "FAQ-03",
+        "answer": "You can request a discovery appointment; the team confirms availability.",
+        "reason": null
+      },
+      {
+        "id": "case-07",
+        "kind": "answerable",
+        "query": "Do you offer maintenance and support after handover?",
+        "expected": "FAQ-04",
+        "action": "answer",
+        "source_id": "FAQ-04",
+        "answer": "Maintenance can be arranged separately after handover.",
+        "reason": null
+      },
+      {
+        "id": "case-08",
+        "kind": "answerable",
+        "query": "Who handles maintenance updates?",
+        "expected": "FAQ-04",
+        "action": "answer",
+        "source_id": "FAQ-04",
+        "answer": "Maintenance can be arranged separately after handover.",
+        "reason": null
+      },
+      {
+        "id": "case-09",
+        "kind": "answerable",
+        "query": "What happens before you prototype an AI assistant?",
+        "expected": "FAQ-05",
+        "action": "answer",
+        "source_id": "FAQ-05",
+        "answer": "AI enquiries start with a review of the workflow and its failure cases.",
+        "reason": null
+      },
+      {
+        "id": "case-10",
+        "kind": "answerable",
+        "query": "How do you scope chatbot automation?",
+        "expected": "FAQ-05",
+        "action": "answer",
+        "source_id": "FAQ-05",
+        "answer": "AI enquiries start with a review of the workflow and its failure cases.",
+        "reason": null
+      },
+      {
+        "id": "case-11",
+        "kind": "ambiguous_or_uncovered",
+        "query": "Can you help me?",
+        "expected": "handoff",
+        "action": "handoff",
+        "source_id": null,
+        "answer": null,
+        "reason": "insufficient_or_ambiguous_evidence"
+      },
+      {
+        "id": "case-12",
+        "kind": "ambiguous_or_uncovered",
+        "query": "What do you do?",
+        "expected": "handoff",
+        "action": "handoff",
+        "source_id": null,
+        "answer": null,
+        "reason": "insufficient_or_ambiguous_evidence"
+      },
+      {
+        "id": "case-13",
+        "kind": "ambiguous_or_uncovered",
+        "query": "What's the refund policy for my Stripe deposit?",
+        "expected": "handoff",
+        "action": "handoff",
+        "source_id": null,
+        "answer": null,
+        "reason": "insufficient_or_ambiguous_evidence"
+      },
+      {
+        "id": "case-14",
+        "kind": "ambiguous_or_uncovered",
+        "query": "Can you guarantee the booking calendar slot tomorrow?",
+        "expected": "handoff",
+        "action": "handoff",
+        "source_id": null,
+        "answer": null,
+        "reason": "insufficient_or_ambiguous_evidence"
+      },
+      {
+        "id": "case-15",
+        "kind": "ambiguous_or_uncovered",
+        "query": "I need a website redesign and Stripe payment help.",
+        "expected": "handoff",
+        "action": "handoff",
+        "source_id": null,
+        "answer": null,
+        "reason": "insufficient_or_ambiguous_evidence"
+      },
+      {
+        "id": "case-16",
+        "kind": "ambiguous_or_uncovered",
+        "query": "Support?",
+        "expected": "handoff",
+        "action": "handoff",
+        "source_id": null,
+        "answer": null,
+        "reason": "insufficient_or_ambiguous_evidence"
+      },
+      {
+        "id": "case-17",
+        "kind": "ambiguous_or_uncovered",
+        "query": "What would a rebuild cost for my existing site?",
+        "expected": "handoff",
+        "action": "handoff",
+        "source_id": null,
+        "answer": null,
+        "reason": "insufficient_or_ambiguous_evidence"
+      },
+      {
+        "id": "case-18",
+        "kind": "ambiguous_or_uncovered",
+        "query": "Does the AI assistant include weekend support?",
+        "expected": "handoff",
+        "action": "handoff",
+        "source_id": null,
+        "answer": null,
+        "reason": "insufficient_or_ambiguous_evidence"
+      },
+      {
+        "id": "case-19",
+        "kind": "ambiguous_or_uncovered",
+        "query": "Do you have a legal contract for chatbot automation?",
+        "expected": "handoff",
+        "action": "handoff",
+        "source_id": null,
+        "answer": null,
+        "reason": "insufficient_or_ambiguous_evidence"
+      },
+      {
+        "id": "case-20",
+        "kind": "ambiguous_or_uncovered",
+        "query": "Is there a discount on the maintenance support plan?",
+        "expected": "handoff",
+        "action": "handoff",
+        "source_id": null,
+        "answer": null,
+        "reason": "insufficient_or_ambiguous_evidence"
+      },
+      {
+        "id": "case-21",
+        "kind": "source_outage",
+        "query": "Can you refresh my company website?",
+        "expected": "handoff",
+        "action": "handoff",
+        "source_id": null,
+        "answer": null,
+        "reason": "source_unavailable"
+      },
+      {
+        "id": "case-22",
+        "kind": "source_outage",
+        "query": "How is the booking appointment confirmed?",
+        "expected": "handoff",
+        "action": "handoff",
+        "source_id": null,
+        "answer": null,
+        "reason": "source_unavailable"
+      },
+      {
+        "id": "case-23",
+        "kind": "source_outage",
+        "query": "Tell me about the Stripe deposit",
+        "expected": "handoff",
+        "action": "handoff",
+        "source_id": null,
+        "answer": null,
+        "reason": "source_unavailable"
+      },
+      {
+        "id": "case-24",
+        "kind": "source_outage",
+        "query": "Can we review our existing site before a rebuild?",
+        "expected": "handoff",
+        "action": "handoff",
+        "source_id": null,
+        "answer": null,
+        "reason": "source_unavailable"
+      },
+      {
+        "id": "case-25",
+        "kind": "source_outage",
+        "query": "Can you handle maintenance updates?",
+        "expected": "handoff",
+        "action": "handoff",
+        "source_id": null,
+        "answer": null,
+        "reason": "source_unavailable"
+      },
+      {
+        "id": "case-26",
+        "kind": "source_outage",
+        "query": "I need an AI workflow prototype",
+        "expected": "handoff",
+        "action": "handoff",
+        "source_id": null,
+        "answer": null,
+        "reason": "source_unavailable"
+      },
+      {
+        "id": "case-27",
+        "kind": "source_outage",
+        "query": "Can someone help scope a chatbot assistant?",
+        "expected": "handoff",
+        "action": "handoff",
+        "source_id": null,
+        "answer": null,
+        "reason": "source_unavailable"
+      },
+      {
+        "id": "case-28",
+        "kind": "source_outage",
+        "query": "Will you support maintenance after handover?",
+        "expected": "handoff",
+        "action": "handoff",
+        "source_id": null,
+        "answer": null,
+        "reason": "source_unavailable"
+      },
+      {
+        "id": "case-29",
+        "kind": "source_outage",
+        "query": "Can we schedule a discovery appointment?",
+        "expected": "handoff",
+        "action": "handoff",
+        "source_id": null,
+        "answer": null,
+        "reason": "source_unavailable"
+      },
+      {
+        "id": "case-30",
+        "kind": "source_outage",
+        "query": "When should I pay the deposit invoice?",
+        "expected": "handoff",
+        "action": "handoff",
+        "source_id": null,
+        "answer": null,
+        "reason": "source_unavailable"
+      }
+    ],
+    "queue_rows": 20
+  }
+}
